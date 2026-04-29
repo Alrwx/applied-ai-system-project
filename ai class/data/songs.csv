@@ -1,0 +1,46 @@
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
+1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18
+2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71
+3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10
+4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86
+5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05
+6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92
+7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89
+8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
+9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
+10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+11,Bass Cathedral,DJ Tektonic,edm,intense,0.95,140,0.72,0.91,0.03
+12,Autumn Letters,Maple Ghost,folk,melancholy,0.30,88,0.38,0.45,0.94
+13,Rage Circuit,Iron Veil,metal,intense,0.97,168,0.31,0.55,0.07
+14,Sunday Morning Tea,Clara Day,acoustic,relaxed,0.25,76,0.74,0.40,0.96
+15,Neon Bounce,Pixel Park,electropop,happy,0.85,128,0.80,0.87,0.12
+16,Rainy Jazz Cafe,Blue Note Trio,jazz,melancholy,0.33,84,0.42,0.48,0.91
+17,Desert Highway,Cactus Radio,country,relaxed,0.55,104,0.68,0.63,0.72
+18,Deep Pulse,Subsonic,edm,focused,0.78,136,0.52,0.84,0.06
+19,Golden Hour Steps,City Flora,pop,happy,0.74,122,0.82,0.76,0.24
+20,Velvet Skyline,Daydream Unit,synthwave,focused,0.69,108,0.57,0.71,0.19
+21,Quiet Lantern,LoRoom,lofi,chill,0.38,76,0.58,0.59,0.83
+22,Code in the Clouds,Byte Garden,lofi,focused,0.46,82,0.61,0.64,0.74
+23,Granite Hearts,North Signal,rock,intense,0.88,148,0.44,0.67,0.11
+24,Afterburn Alley,Chrome District,rock,intense,0.94,156,0.41,0.69,0.08
+25,Silver Train,Blue Note Trio,jazz,relaxed,0.41,92,0.69,0.57,0.79
+26,Hearthside Paper,Maple Ghost,folk,relaxed,0.29,86,0.66,0.43,0.95
+27,Ocean Glass,Clara Day,acoustic,chill,0.31,74,0.63,0.46,0.97
+28,Static Bloom,Pixel Park,electropop,happy,0.79,126,0.78,0.85,0.10
+29,Prism Sprint,DJ Tektonic,edm,intense,0.92,142,0.70,0.89,0.04
+30,Map Room,Cactus Radio,country,melancholy,0.47,98,0.51,0.55,0.77
+31,Moonlit Archive,Paper Lanterns,lofi,chill,0.44,79,0.57,0.61,0.81
+32,Iron Horizon,Iron Veil,metal,intense,0.96,170,0.29,0.53,0.06
+33,Soft Geometry,Orbit Bloom,ambient,focused,0.34,64,0.62,0.39,0.93
+34,Morning Canvas,Indigo Parade,indie pop,happy,0.72,120,0.79,0.75,0.32
+35,Cascade Signal,Neon Echo,synthwave,moody,0.77,112,0.50,0.74,0.21
+36,Velour Room,Slow Stereo,jazz,chill,0.36,88,0.64,0.52,0.88
+37,Riverline Postcard,Maple Ghost,folk,melancholy,0.27,82,0.40,0.42,0.96
+38,Driftline Study,Byte Garden,lofi,focused,0.43,81,0.60,0.63,0.76
+39,Voltage Bloom,Subsonic,edm,happy,0.86,134,0.74,0.90,0.05
+40,Dust and Chrome,North Signal,rock,moody,0.81,138,0.46,0.65,0.14
+41,Sunset Overpass,City Flora,pop,relaxed,0.63,116,0.76,0.72,0.28
+42,Meadow Morse,Clara Day,acoustic,relaxed,0.24,70,0.72,0.38,0.98
+43,Night Shift Notes,LoRoom,lofi,chill,0.41,77,0.55,0.60,0.84
+44,Brightline Parade,Neon Echo,pop,happy,0.77,125,0.83,0.78,0.16
+45,Thunder Chapel,Voltline,rock,intense,0.90,150,0.47,0.68,0.09
